@@ -1,1 +1,11 @@
-{}
+{
+  "title": "Filter",
+  "open": "Open filter",
+  "apply": "Apply",
+  "reset": "Clear all parameters",
+  "confirm": {
+    "title": "Do you want to apply new filter",
+    "useOld": "Use old filter",
+    "applyNew": "Apply new filter"
+  }
+}
